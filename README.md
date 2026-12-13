@@ -186,4 +186,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For high-security use cases, use established, audited secure communication tools instead.
 
-Mantained by Abhyudaya Sharma and Pritish Hotwani at Annex Studios 
+**Mantained by Abhyudaya Sharma and Pritish Hotwani at Annex Studios**
