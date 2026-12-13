@@ -185,3 +185,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Veil is experimental software.** It has not been audited by security professionals. Use at your own risk. The authors are not responsible for any data loss, privacy breaches, or other issues that may arise from using this software.
 
 For high-security use cases, use established, audited secure communication tools instead.
+
+Mantained by Abhyudaya Sharma and Pritish Hotwani at Annex Studios 
